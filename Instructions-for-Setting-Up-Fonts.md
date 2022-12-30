@@ -1,0 +1,1 @@
+* https://www.worldanvil.com/w/WorldAnvilCodex/a/fonts
